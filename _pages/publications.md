@@ -4,6 +4,12 @@ title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
+<b>Simulator-as-Proxy World Model for Robot Manipulation</b><br>
+Tingting Liao, <b>Mingjia Huo</b>, Hao Li, Zhengzhong Liu, Eric P. Xing, Guangyi Liu <br>
+<i>arXiv preprint, 2026</i>.<br>
+<a href="https://arxiv.org/abs/2611.32786">Paper</a> <a href="https://tingtingliao.github.io/SimPWM">Project</a> <a href="https://github.com/TingtingLiao/SimPWM">Code</a>
+
+
 <b>Evaluating Spatiotemporal Reasoning of Vision-Language Models in Atari Gameplay</b><br>
 <b>Mingjia Huo</b>, Yao Fu, Bo Chang, Yaqing Wang, Dawei Zhu, Dylan Zhang, Xinyang Yi, Lichan Hong, Ed H. Chi, Hao Zhang, Jiaxi Tang <br>
 <i>NeurIPS 2026 Evaluations and Datasets</i>.<br>
