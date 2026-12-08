@@ -13,7 +13,7 @@ Tingting Liao, <b>Mingjia Huo</b>, Hao Li, Zhengzhong Liu, Eric P. Xing, Guangyi
 <b>Evaluating Spatiotemporal Reasoning of Vision-Language Models in Atari Gameplay</b><br>
 <b>Mingjia Huo</b>, Yao Fu, Bo Chang, Yaqing Wang, Dawei Zhu, Dylan Zhang, Xinyang Yi, Lichan Hong, Ed H. Chi, Hao Zhang, Jiaxi Tang <br>
 <i>NeurIPS 2026 Evaluations and Datasets</i>.<br>
-<a href="https://mignonjia.github.io/AtariBench/">Paper</a> <a href="https://colab.research.google.com/drive/1QGKH3j1goKbDgQy1sJCPXkpEb-tFy38Y">Colab</a>
+<a href="https://mignonjia.github.io/AtariBench/neurips_2026.pdf">Paper</a> <a href="https://mignonjia.github.io/AtariBench/">Project</a> <a href="https://colab.research.google.com/drive/1QGKH3j1goKbDgQy1sJCPXkpEb-tFy38Y">Colab</a>
 
 
 <b>HeroWorld: Long-Horizon Action-Conditioned World Models for Third-Person Games</b><br>
